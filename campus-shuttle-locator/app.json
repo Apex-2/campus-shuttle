@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Campus Shuttle Locator",
+    "slug": "campus-shuttle-locator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "campus-shuttle"
+  }
+}
+
